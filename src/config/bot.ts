@@ -2,7 +2,11 @@
  * Bot configuration and setup
  */
 
+import { config } from "dotenv";
 import { Client, GatewayIntentBits, SlashCommandBuilder, REST, Routes } from "discord.js";
+
+// Load environment variables from .env file
+config();
 
 // Environment variables
 const TOKEN = process.env.DISCORD_TOKEN;

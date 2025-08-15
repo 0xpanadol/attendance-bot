@@ -13,8 +13,8 @@ import {
   handlePlayerCommand,
   handleTopPlayersCommand,
   handleGuildStatsCommand,
-  handleNotifyCommand,
-  handleTestPingCommand,
+  // handleNotifyCommand,
+  // handleTestPingCommand,
   handleInactiveCommand,
   handleRolesCommand,
   handlePerformanceCommand,
@@ -119,9 +119,8 @@ async function main() {
   }
 }
 
-if (import.meta.main) {
-  main().catch((error) => {
-    console.error("❌ Unhandled error in main:", error);
-    process.exit(1);
-  });
-}
+// Start the bot immediately (works for both Node.js and Bun)
+main().catch((error) => {
+  console.error("❌ Unhandled error in main:", error);
+  process.exit(1);
+});
